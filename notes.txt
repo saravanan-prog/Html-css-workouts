@@ -1,0 +1,58 @@
+Dom  => Document Object model.
+     => Tree level Architecture.
+
+
+Tags => tag is helps to project the contect. 
+     => Two types
+        - Paried Tag
+        - Non-Paried Tag
+
+     => Example : <p>, <h1> to <h6>
+
+
+Elements => Tags + Content
+         => <p> Hello html World </p>
+         => Types of 4 types
+              - Block
+              - inline
+              - void
+              - Semmantic
+
+    Block Level => it is occupied full row (or) Entire workspace. 
+    Inline      => it is ocuuped specifed workspace.
+    void        => the void is non-paired is called void element. without closing tags
+    Semmantic   => it is understandable tags. machine and humman.
+
+
+<div> vs <span>
+
+     div => Block level container Element.
+         => it is occupied horizontal workspace.
+         
+     span => it is a Inline container Element.
+          => it is a occupied specified vertical workspace.
+
+
+Listing Type (3)
+ 
+     => Order List    [ [1,2,3....10 ] [A,B,C,D...Z] [I,II,III...] ]
+     => unOrder List  [ [ Bullet, diamand, Square ] ]
+     => Description List [ headContent,childView]
+
+
+Attributes => it is additonal information of the tags.
+
+     ID vs Class
+
+           => id - unique
+           => class - not unique
+
+img vs svg
+    Img - collection of pixels
+    svg - scable vector graphics
+
+html vs html5
+
+     - audio
+     - video
+

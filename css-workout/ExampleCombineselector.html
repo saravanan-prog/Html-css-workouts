@@ -1,0 +1,52 @@
+<html>
+     <head>
+        <title> CSS Example Cobime and Global Selector</title>
+     </head>
+     <body> 
+        <div class="container-fresher">
+            <p>Hello Asima</p>
+            <p>Hello Raveena</p>
+        </div>
+
+        <div class="container-Experiece">
+            <p id="topper"> Hello Karthik</p>
+            <p> Hello Dinesh</p>
+        </div>
+
+        <div class="teamleaders">
+            <h1> Hello xxxx</h1>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dignissimos dolorem ipsam beatae delectus consectetur impedit temporibus, magni magnam, repellat, modi similique voluptatum eos corporis facilis tenetur eligendi nesciunt. Eligendi, tempora.</p>
+
+            <input type="text" />
+           
+        </div>
+        
+     </body>
+
+     <style>
+        
+       
+        /* Combine selector */ 
+        .container-fresher > p {
+            background-color: #a3ade0;
+        }
+
+        .container-Experiece > p {
+            color:black;
+            background-color: rgb(102, 204, 126);
+        }
+        /* Common Selector */
+        h1,h2,h3,h4,h5,h6,p,input{
+            
+            background-color: violet;
+        } 
+        /*Univesal selector*/
+        * {
+            background-color: orange;
+            color:white;
+        }
+
+       
+    </style>
+
+</html>

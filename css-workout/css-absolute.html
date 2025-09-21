@@ -1,0 +1,31 @@
+<html>
+    <head>
+        <title>CSS - Positon - Absolute - Example</title>
+    </head>
+    <body> 
+        <div class="container">
+            <h1>CSS Position Absolute Example</h1>
+            <p>This example demonstrates how to use the CSS position property with the value "absolute".</p>
+        </div>
+    </body>
+    <style>
+         .container {
+            border : 2px solid red;
+            width: 50%;
+            position: relative;
+            right:0;
+            left:150px;
+         }
+
+         .container > h1 {
+            border : 2px solid green;
+            width: 50%;
+            position: absolute;
+            right:0;
+            top:50px;
+            left:50px;
+         }
+    </style>
+    
+
+</html>

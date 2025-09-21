@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset='utf-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <title>Page Title</title>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <link rel='stylesheet' type='text/css' media='screen' href='main.css'>
+    <script src='main.js'></script>
+</head>
+<body>
+      <div>
+          Lorem ipsum, dolor sit amet consectetur adipisicing elit. Nesciunt repudiandae veniam, iusto dolores doloribus error quisquam ratione? Quia veniam magni amet et ipsum a fugiat est, eveniet molestias enim natus?
+      </div>
+
+      <div class="container">
+            <div>1</div>
+            <div>2</div>
+            <div>3</div>
+            <div>4</div>
+            <div>5</div>
+            <div>6</div>
+            <div>7</div>
+            <div>8</div>
+            <div>9</div>
+            <div>10</div>
+      </div>
+
+      <div class="web-educationview">
+         <table border="2">
+             <tr>
+                 <th>SSLC</th>
+                 <th>HSC</th>
+                 <th>Degree</th>
+             </tr>
+             <tr> 
+                 <td> 45%</td>
+                  <td> 65%</td>
+                   <td> 85%</td>
+             </tr>
+              
+         </table>
+      </div>
+
+      <div class="mobile-educationview">
+          <p> 10th standard mark 100%</p>
+          <p> 12th standard mark 60%</p>
+          <p> degree  mark 80%</p>
+      </div>
+</body>
+
+  <style>
+      div {
+         background-color: brown;
+         color:white;
+         padding:20px;
+      }
+      .container{
+        display: flex;
+        gap : 20px;
+        background-color: black;
+        color:white;
+        padding: 20px;
+      }
+      .mobile-educationview{
+        display: none;
+      }
+      /* Mobile view */
+      @media screen and ((min-width:200px) and (max-width:420px)){
+        div {
+            background-color: green;
+            color:white;
+            padding:20px;
+        }
+        .container {
+            display: flex;
+            flex-direction: column;
+            gap : 20px;
+            background-color: black;
+            color:white;
+            padding: 20px;
+        }
+        .web-educationview{
+            display: none;
+        }
+        .mobile-educationview{
+            display: block;
+        }
+      }
+    
+      /*Ipad */
+      @media screen and ((min-width:421px) and (max-width:770px)) {
+        div {
+            background-color: violet;
+            color:white;
+            padding:20px;
+        }
+      }
+  </style>
+
+
+
+
+</html>

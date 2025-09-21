@@ -1,0 +1,48 @@
+body{
+    margin:0;
+}
+
+header {
+    background-color: brown;
+    color:white;
+    height: 100px;
+    margin:0;
+    display:flex;
+}
+header>.logo  {
+    /* border:2px solid blue; */
+    width: 65%;
+    margin:20px;
+}
+.logo>img {
+    height: 70px;
+    width: 70px;
+    border-radius: 30px;
+}
+header>.menu>ul{
+    display:flex;
+    gap:20px;
+    
+}
+li{
+    list-style-type: none;
+    padding: 20px;
+    
+}
+a{
+    text-decoration: none;
+    color:white;
+}
+
+main {
+    /* background-color: blue; */
+    /* color:white; */
+    height: 500px;
+    margin:0;
+}
+
+footer{
+    background-color: green;
+    color:white;
+     margin:0;
+}
